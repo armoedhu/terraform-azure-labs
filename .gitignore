@@ -1,0 +1,16 @@
+# Terraform internal files
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Variables sensibles
+*.tfvars
+terraform.tfvar
+
+# Executables
+*.exe
+
+# Logs
+*.log
